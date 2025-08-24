@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Form</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.7/css/bootstrap.min.css"
+        integrity="sha512-fw7f+TcMjTb7bpbLJZlP8g2Y4XcCyFZW8uy8HsRZsH/SwbMw0plKHFHr99DN3l04VsYNwvzicUX/6qurvIxbxw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./stylesheet.css">
+</head>
+
+<body class="bg-success-subtle">
+    <div class="position-fixed top-0 end-0 p-3" style="z-index: 1055">
+        <div id="successToast" class="toast align-items-center text-white bg-success border-0" role="alert"
+            aria-live="assertive" aria-atomic="true">
+            <div class="d-flex">
+                <div class="toast-body">
+                    <strong>Message Sent!</strong> Thanks for completing the form. We'll be in touch soon!
+                </div>
+                <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"
+                    aria-label="Close"></button>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="contact-form bg-light m-4 p-3">
+        <h2 class="fw-bold">Contact Us</h2>
+        <form class="myForm m-2 ">
+            <div class="names">
+                <div class="mb-3">
+                    <label for="inputFirstName" class="form-label required">First Name</label>
+                    <input type="text" id="inputFirstName" class="form-control" aria-describedby="firstNameHelp"
+                        required>
+                    <div class="invalid-feedback">
+                        This field is required
+                    </div>
+                </div>
+
+                <div class="mb-3">
+                    <label for="inputLastName" class="form-label required">Last Name</label>
+                    <input type="text" id="inputLastName" class="form-control" aria-describedby="lastNameHelp" required>
+                    <div class="invalid-feedback">
+                        This field is required
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-3">
+                <label for="inputEmail" class="form-label required">Email Address</label>
+                <input type="text" id="inputEmail" class="form-control" aria-describedby="emailHelp" required>
+                <div class="invalid-feedback">
+                    Please enter a valid email address
+                </div>
+            </div>
+
+            <label class="form-label required">Query Type</label>
+            <div class="mb-1 rad-buttons">
+                <div class="form-check border p-2 mb-1 radio-button">
+                    <input class="form-check-input mx-2" type="radio" name="query" id="generalEnquiry">
+                    <label class="form-check-label" for="generalEnquiry">General Enquiry</label>
+                </div>
+                <div class="form-check border p-2 mb-1">
+                    <input class="form-check-input mx-2" type="radio" name="query" id="supportRequest">
+                    <label class="form-check-label" for="supportRequest">Support Request</label>
+                </div>
+                <div id="radioError" style="color:#dc3545; display:none;">
+                    Please select a query type
+                </div>
+            </div>
+
+            <div class="mb-3">
+                <label for="Textarea1" class="form-label required">Message</label>
+                <textarea class="form-control" id="Textarea1" rows="12"></textarea>
+                <div class="invalid-feedback">
+                    This field is required
+                </div>
+            </div>
+
+            <div class="form-check d-flex align-items-center mb-1">
+                <input class="form-check-input me-2" type="checkbox" id="checkDefault">
+                <label class="form-check-label required" for="checkDefault">
+                    I consent to being contacted by the team.
+                </label>
+            </div>
+            <div id="checkboxError" style="color:#dc3545; display:none;">
+                To submit this form, please consent to being contacted
+            </div>
+
+            <button type="submit" class="btn btn-success w-100">Submit</button>
+        </form>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.7/js/bootstrap.bundle.min.js"
+        integrity="sha512-q6x9L0u6TiyhZ7IuGZ4zSLO0r8fg1nn/5QxcmkIu2TPGx6slzKX/jGrlHke1Gfb5M/e0H+q4kxwKzZ6G9ym4RQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="./main.js"></script>
+</body>
+
+</html>
